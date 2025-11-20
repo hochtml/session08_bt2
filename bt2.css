@@ -1,0 +1,29 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.child {
+  width: calc(25% - 10px);
+  background-color: rgb(232, 116, 93);
+  height: 100px;
+  line-height: 100px;
+  text-align: center;
+  color: #fff;
+}
+@media screen and (max-width: 1024px) {
+  .child {
+    width: calc(50% - 10px);
+  }
+}
+@media screen and (max-width: 768px) {
+  .child {
+    width: calc(100% - 10px);
+  }
+}
